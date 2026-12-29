@@ -1,0 +1,33 @@
+__pycache__/
+.venv/
+figures/
+redrawn_figures/
+redrawn_vectors/
+*.parquet
+/reproducibility/hourly_trace/panel.csv
+/reproducibility/hourly_trace/observed_pods.csv
+/reproducibility/hourly_trace/source_partitions/*
+!/reproducibility/hourly_trace/source_partitions/archive_members.json
+/reproducibility/extended_studies/additional_trace_partitions/
+/reproducibility/structural_studies/trace_ranges/
+
+# Inputs reconstructed from the provider. Retain the selected member index.
+/operating_studies/hourly_trace/panel.csv
+/operating_studies/hourly_trace/observed_pods.csv
+/operating_studies/hourly_trace/source_partitions/*
+!/operating_studies/hourly_trace/source_partitions/archive_members.json
+/operating_studies/extended_studies/additional_trace_partitions/
+*.pending
+
+# Local working files and optional replay output
+.DS_Store
+Thumbs.db
+*.py[cod]
+*.tmp
+*.download
+*.partial
+.env
+/replay_output/
+/replication_output/
+regenerated_figures/
+/reproducibility/structural_studies/*.pending
