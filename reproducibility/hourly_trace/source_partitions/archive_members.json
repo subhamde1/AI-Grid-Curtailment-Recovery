@@ -1,0 +1,434 @@
+[
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=00/part-000.parquet",
+    "offset": 21397237023,
+    "size": 82525604,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=01/part-000.parquet",
+    "offset": 21479762715,
+    "size": 79819507,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=02/part-000.parquet",
+    "offset": 21559582310,
+    "size": 83381308,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=03/part-000.parquet",
+    "offset": 21642963706,
+    "size": 84257176,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=04/part-000.parquet",
+    "offset": 21727220970,
+    "size": 81531476,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=05/part-000.parquet",
+    "offset": 21808752534,
+    "size": 82733790,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=06/part-000.parquet",
+    "offset": 21891486412,
+    "size": 83622292,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=07/part-000.parquet",
+    "offset": 21975108792,
+    "size": 83814306,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=08/part-000.parquet",
+    "offset": 22058923186,
+    "size": 85687924,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=09/part-000.parquet",
+    "offset": 22144611198,
+    "size": 84973479,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=10/part-000.parquet",
+    "offset": 22229584765,
+    "size": 84176074,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=11/part-000.parquet",
+    "offset": 22313760927,
+    "size": 85440109,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=12/part-000.parquet",
+    "offset": 22399201124,
+    "size": 84096224,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=13/part-000.parquet",
+    "offset": 22483297436,
+    "size": 83461419,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=14/part-000.parquet",
+    "offset": 22566758943,
+    "size": 86080595,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=15/part-000.parquet",
+    "offset": 22652839626,
+    "size": 86101668,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=16/part-000.parquet",
+    "offset": 22738941382,
+    "size": 86561466,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=17/part-000.parquet",
+    "offset": 22825502936,
+    "size": 81215241,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=18/part-000.parquet",
+    "offset": 22906718265,
+    "size": 78410233,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=19/part-000.parquet",
+    "offset": 22985128586,
+    "size": 84056197,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=20/part-000.parquet",
+    "offset": 23069184871,
+    "size": 88557548,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=21/part-000.parquet",
+    "offset": 23157742507,
+    "size": 87772120,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=22/part-000.parquet",
+    "offset": 23245514715,
+    "size": 82762500,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=109/hour=23/part-000.parquet",
+    "offset": 23328277303,
+    "size": 82308796,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=00/part-000.parquet",
+    "offset": 24867454305,
+    "size": 87608002,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=01/part-000.parquet",
+    "offset": 24955062395,
+    "size": 84977430,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=02/part-000.parquet",
+    "offset": 25040039913,
+    "size": 83311504,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=03/part-000.parquet",
+    "offset": 25123351505,
+    "size": 82284560,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=04/part-000.parquet",
+    "offset": 25205636153,
+    "size": 81710060,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=05/part-000.parquet",
+    "offset": 25287346301,
+    "size": 82446695,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=06/part-000.parquet",
+    "offset": 25369793084,
+    "size": 84781699,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=07/part-000.parquet",
+    "offset": 25454574871,
+    "size": 83951104,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=08/part-000.parquet",
+    "offset": 25538526063,
+    "size": 84037528,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=09/part-000.parquet",
+    "offset": 25622563679,
+    "size": 84503826,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=10/part-000.parquet",
+    "offset": 25707067593,
+    "size": 87619890,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=11/part-000.parquet",
+    "offset": 25794687571,
+    "size": 91063392,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=12/part-000.parquet",
+    "offset": 25885751051,
+    "size": 88859760,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=13/part-000.parquet",
+    "offset": 25974610899,
+    "size": 88478308,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=14/part-000.parquet",
+    "offset": 26063089295,
+    "size": 93900704,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=15/part-000.parquet",
+    "offset": 26156990087,
+    "size": 88764595,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=16/part-000.parquet",
+    "offset": 26245754770,
+    "size": 86502843,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=17/part-000.parquet",
+    "offset": 26332257701,
+    "size": 84750124,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=18/part-000.parquet",
+    "offset": 26417007913,
+    "size": 83966991,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=19/part-000.parquet",
+    "offset": 26500974992,
+    "size": 83529305,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=20/part-000.parquet",
+    "offset": 26584504385,
+    "size": 84741840,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=21/part-000.parquet",
+    "offset": 26669246313,
+    "size": 90206603,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=22/part-000.parquet",
+    "offset": 26759453004,
+    "size": 93276961,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=110/hour=23/part-000.parquet",
+    "offset": 26852730053,
+    "size": 95856851,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=00/part-000.parquet",
+    "offset": 26948586992,
+    "size": 92926414,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=01/part-000.parquet",
+    "offset": 27041513494,
+    "size": 89529743,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=02/part-000.parquet",
+    "offset": 27131043325,
+    "size": 89102298,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=03/part-000.parquet",
+    "offset": 27220145711,
+    "size": 90039081,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=04/part-000.parquet",
+    "offset": 27310184880,
+    "size": 86975296,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=05/part-000.parquet",
+    "offset": 27397160264,
+    "size": 85905691,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=06/part-000.parquet",
+    "offset": 27483066043,
+    "size": 83162178,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=07/part-000.parquet",
+    "offset": 27566228309,
+    "size": 86440204,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=08/part-000.parquet",
+    "offset": 27652668601,
+    "size": 88450858,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=09/part-000.parquet",
+    "offset": 27741119547,
+    "size": 88283212,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=10/part-000.parquet",
+    "offset": 27829402847,
+    "size": 90814779,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=11/part-000.parquet",
+    "offset": 27920217714,
+    "size": 87635545,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=12/part-000.parquet",
+    "offset": 28007853347,
+    "size": 92593748,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=13/part-000.parquet",
+    "offset": 28100447183,
+    "size": 107727495,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=14/part-000.parquet",
+    "offset": 28208174766,
+    "size": 111326712,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=15/part-000.parquet",
+    "offset": 28319501566,
+    "size": 95839274,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=16/part-000.parquet",
+    "offset": 28415340928,
+    "size": 93282997,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=17/part-000.parquet",
+    "offset": 28508624013,
+    "size": 85391111,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=18/part-000.parquet",
+    "offset": 28594015212,
+    "size": 81332906,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=19/part-000.parquet",
+    "offset": 28675348206,
+    "size": 81611754,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=20/part-000.parquet",
+    "offset": 28756960048,
+    "size": 83586656,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=21/part-000.parquet",
+    "offset": 28840546792,
+    "size": 84947518,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=22/part-000.parquet",
+    "offset": 28925494398,
+    "size": 83149592,
+    "compression": 0
+  },
+  {
+    "name": "asi_opensource_pod_hourly/day=111/hour=23/part-000.parquet",
+    "offset": 29008644078,
+    "size": 80392065,
+    "compression": 0
+  }
+]
